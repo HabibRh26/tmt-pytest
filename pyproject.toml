@@ -1,0 +1,12 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "tmt-pytest"
+version = "1.0"
+description = "Test Management Tool"
+dependencies = [
+    "tmt",
+    "pytest",
+    ]
