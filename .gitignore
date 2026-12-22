@@ -1,1 +1,5 @@
 prepare_sources_result*/
+*.rpm
+*.log
+*.tar.gz
+__pycache__

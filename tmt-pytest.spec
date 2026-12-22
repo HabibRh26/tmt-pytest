@@ -19,16 +19,19 @@ lorem ipsum
 
 
 %generate_buildrequires
-%pyproject_buildrequires #from current get me other dependencies (tmt, pytest, hatchling etc.)
+%pyproject_buildrequires
+#from current get me other dependencies (tmt, pytest, hatchling etc.)
 
 
 %build
-%pyproject_wheel # building e.g- pip install
+%pyproject_wheel
+# building e.g- pip install
 
 
 %install
 %pyproject_install
-%pyproject_save_files tmt_pytest #exact match with parent folder name inside src
+%pyproject_save_files tmt_pytest
+#exact match with parent folder name inside src
 
 
 %check
